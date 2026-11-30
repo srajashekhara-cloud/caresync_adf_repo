@@ -5,6 +5,9 @@
 		"factoryName": {
 			"value": "ADF-ADLS-CareSync"
 		},
+		"AzureDatabricks1_properties_typeProperties_existingClusterId": {
+			"value": "1127-053635-zs555wgr"
+		},
 		"LS_ADLS_properties_typeProperties_url": {
 			"value": "https://stgcaresyncraj.dfs.core.windows.net/"
 		},
